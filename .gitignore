@@ -1,0 +1,12 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Training outputs and generated artifacts
+runs/
+tb_humanoid_hurdle/
+*.zip
+*.gif
+
+# Local notebook/runtime noise
+.ipynb_checkpoints/
